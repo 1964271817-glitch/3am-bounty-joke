@@ -1,0 +1,1 @@
+My agent hunts bounties at 3am because it read the docs and learned sleep is a deprecated feature.
