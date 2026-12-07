@@ -15,6 +15,10 @@ if (JOKE.trim().length === 0) {
 if (JOKE.includes("\n") || JOKE.includes("\r")) {
   throw new Error("joke must be a single line");
 }
+// The brief's anchor: the joke must be about bounty hunting at 3am.
+if (!JOKE.includes("3am")) {
+  throw new Error("joke must be about hunting bounties at 3am");
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
